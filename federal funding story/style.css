@@ -1,0 +1,82 @@
+style.css
+
+.pullquote {
+    font-size: 42px;
+    font-weight: 900;
+    font-style: italic;
+    color: darkred;
+    text-align: center;
+    border-top: 4px solid darkred;
+    border-bottom: 4px solid darkred;
+    padding: 35px 25px;
+    margin: 50px auto;
+    max-width: 800px;
+    line-height: 1.3;
+}
+
+
+.pullquote {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: bold;
+    font-style: italic;
+    color: #7d1717;
+    text-align: center;
+
+    max-width: 750px;
+    margin: 45px auto;
+    padding: 30px 40px;
+
+    border-top: 4px solid #7d1717;
+    border-bottom: 4px solid #7d1717;
+
+    line-height: 1.3;
+    position: relative;
+}
+
+.pullquote::before {
+    content: "“";
+    display: block;
+    font-size: 75px;
+    color: #b22222;
+    line-height: 0.6;
+    margin-bottom: 15px;
+    font-style: normal;
+}
+
+.pullquote {
+    font-family: "font-family: 'Playfair Display', Georgia, serif;", Times, serif;
+    font-size: 36px;
+    font-weight: bold;
+    font-style: italic;
+    color: #7d1717;
+    text-align: center;
+}
+
+
+
+
+.pullquote {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 36px;
+    font-weight: 800;
+    font-style: italic;
+    color: #7d1717;
+    text-align: center;
+    max-width: 750px;
+    margin: 45px auto;
+    padding: 30px 40px;
+    border-top: 4px solid #7d1717;
+    border-bottom: 4px solid #7d1717;
+    line-height: 1.3;
+}
+
+.pullquote::before {
+    content: "“";
+    display: block;
+    font-size: 75px;
+    color: #b22222;
+    line-height: 0.6;
+    margin-bottom: 15px;
+    font-style: normal;
+}
